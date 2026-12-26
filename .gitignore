@@ -1,0 +1,33 @@
+# Local secrets and generated runtime state
+share.key
+public-url.txt
+tunnel-web.log*
+*.log
+*.bak
+*.tmp
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local engines, models and heavy runtime assets (never publish these)
+models/
+v*/
+profiles/
+backups/
+shots/
+dist/
+*.prof
+*.basalt
+*.gguf
+*.safetensors
+*.zip
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
