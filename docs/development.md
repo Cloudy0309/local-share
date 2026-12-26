@@ -175,5 +175,5 @@ python tests/smoke_test.py
    git grep -n -i -E "share\\.key|app\\.lhr\\.life|[A-Z]:\\\\" || true
    ```
 4. `docs/images` 中只放脱敏的界面截图。
-5. 如要开源，由仓库所有者添加 `LICENSE` 并填写版权信息。
+5. 保持根目录 `LICENSE`（MIT）与版权信息完整；提交贡献即表示同意按该许可证发布。
 6. 不要把 `models/`、引擎归档、`.venv/`、`profiles/`、`backups/`、`shots/` 或任何访问日志推送到 GitHub；`.gitignore` 已做基础排除。

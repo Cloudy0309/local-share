@@ -173,4 +173,4 @@ git status --short
 git grep -n -E "your-real-key|/absolute/path/to/private" || true
 ```
 
-不要提交 `share.key`、`public-url.txt`、`tunnel-web.log`、真实聊天截图、本机 `basalt_config.json` 或任何模型文件。仓库暂无许可证文件，请按需补充。
+不要提交 `share.key`、`public-url.txt`、`tunnel-web.log`、真实聊天截图、本机 `basalt_config.json` 或任何模型文件。本项目采用根目录 `LICENSE` 中的 MIT License。

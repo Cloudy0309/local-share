@@ -173,4 +173,7 @@ python tests/smoke_test.py
 - 界面品牌为作者自用样式；本仓库是前端与网关层，不冒充 Basalt 或 Strata 官方项目。
 - Basalt、Strata、Ollama、LM Studio 的名称和权利归各自项目所有。
 - 外网分享依赖第三方临时隧道服务，可用性、限速和域名由该服务决定。
-- 仓库未附带开源许可证文件；如需以特定许可证发布，请由仓库所有者自行选择并添加 `LICENSE`。
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE) 开源，版权所有 © 2026 Cloudy0309。
