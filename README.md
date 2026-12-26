@@ -85,6 +85,16 @@
 - 停止网关时自动清理隧道；启动时清理遗留隧道和陈旧路径文件。
 - 适用条件与注意事项见 [docs/configuration.md](docs/configuration.md#外网分享)。
 
+#### 外网分享界面
+
+桌面端外网分享面板：状态点亮为「外网已开启」，显示临时公网地址，并提供复制链接与关闭分享入口。
+
+![桌面端外网分享面板](docs/images/share-desktop.png)
+
+<p align="center"><img src="docs/images/share-mobile.png" alt="手机端外网分享面板" width="300"></p>
+
+<p align="center"><sub>手机端底部弹层 · 临时公网地址与访问码已脱敏，仅作界面展示</sub></p>
+
 ## 快速开始
 
 要求：Python **3.10+**（在 3.12 实测），现代浏览器。`chatsrv.py` 只使用 Python 标准库，无需安装依赖。
